@@ -14,7 +14,7 @@ M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg. I build RAG, L
 |---|---|---|
 | [IndustrialAICopilot](https://github.com/nithya-prakash/IndustrialAICopilot) | Maintenance copilot: LangGraph multi-agent supervisor with human approval, hybrid search over equipment manuals, MCP server | Retrieval MRR 0.959 on 53 questions, 0.730 on 50 paraphrased ones |
 | [HybridRAG](https://github.com/nithya-prakash/HybridRAG) | RAG over your own documents: dense + Postgres full-text search with RRF fusion, cross-encoder reranking, and a guard that declines questions it can't back up | Recall@1 0.817 on 30 hard questions (dense alone: 0.483) · declined 13 of 17 unanswerable questions |
-| [ClauseGuard](https://github.com/nithya-prakash/ClauseGuard) | First-pass compliance screening of German contracts against BGB and DSGVO, every finding tied to a verified citation | Recall@5 1.00 on 15 queries · 135 tests · its LoRA classifier lost to TF-IDF, and the README says so |
+| [ClauseGuard](https://github.com/nithya-prakash/ClauseGuard) | First-pass risk screening of German contracts against BGB and DSGVO: an evidence gate decides when the LLM may assess a clause, and every citation it makes is checked against the statute | Evidence gate 0.79 on 63 labeled clauses · 8 of 10 LLM citations verified · its LoRA classifier lost to TF-IDF, and the README says so |
 | [FleetOps](https://github.com/nithya-prakash/FleetOps) | MLOps for edge AI: quality-gated canary rollout with automatic rollback, drift detection, inference over MQTT | F1 0.85 on 662 held-out real rig cycles · a faulty canary rolled back in about 1 s |
 
 ### See them run
