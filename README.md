@@ -17,6 +17,18 @@ M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg. I build RAG, L
 | [ClauseGuard](https://github.com/nithya-prakash/ClauseGuard) | First-pass compliance screening of German contracts against BGB and DSGVO, every finding tied to a verified citation | Recall@5 1.00 on 15 queries · 135 tests · its LoRA classifier lost to TF-IDF, and the README says so |
 | [FleetOps](https://github.com/nithya-prakash/FleetOps) | MLOps for edge AI: quality-gated canary rollout with automatic rollback, drift detection, inference over MQTT | F1 0.85 on 662 held-out real rig cycles · a faulty canary rolled back in about 1 s |
 
+### See them run
+
+Real-time recordings of the current versions, no cuts. Click one for the full-size GIF in its repo.
+
+<table>
+  <tr>
+    <td><a href="https://github.com/nithya-prakash/IndustrialAICopilot"><img src="https://raw.githubusercontent.com/nithya-prakash/IndustrialAICopilot/main/docs/images/demo.gif" width="100%" alt="IndustrialAICopilot in the browser: a diagnosis with every cause cited to the manual waits for a second person's approval"></a><br><sub><b>IndustrialAICopilot</b>: cited diagnosis, then a second person approves</sub></td>
+    <td><a href="https://github.com/nithya-prakash/HybridRAG"><img src="https://raw.githubusercontent.com/nithya-prakash/HybridRAG/main/docs/demo.gif" width="100%" alt="HybridRAG in the browser: upload documents, answers stream in with their sources, a question the documents don't cover is declined"></a><br><sub><b>HybridRAG</b>: streamed answers with sources, and an honest decline</sub></td>
+    <td><a href="https://github.com/nithya-prakash/FleetOps"><img src="https://raw.githubusercontent.com/nithya-prakash/FleetOps/main/docs/demo.gif" width="100%" alt="FleetOps in Prometheus while the demo runs: canary rollback, an edge device's offline buffer, drift and alerts firing"></a><br><sub><b>FleetOps</b>: canary rollback, offline buffer and drift alerts in Prometheus</sub></td>
+  </tr>
+</table>
+
 ## More work
 
 - **Data platforms & IoT:** [InduSense](https://github.com/nithya-prakash/InduSense) (MQTT + Kafka telemetry, anomaly detection, Grafana, Kubernetes + Helm), [FinSight](https://github.com/nithya-prakash/FinSight) (fraud analytics on synthetic data: streaming scoring, dbt + Dagster, guarded Text-to-SQL), [InferenceStack](https://github.com/nithya-prakash/InferenceStack) (C++17 ONNX Runtime engine, Java 21 Spring Boot gateway)
