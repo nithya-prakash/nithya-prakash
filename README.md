@@ -41,10 +41,10 @@ Real-time recordings of the current versions, no cuts. Click one for the full-si
 ## Skills
 
 - **Core:** Python, SQL, Docker, Git, GitHub Actions
-- **GenAI:** RAG, LangGraph, Qdrant, FAISS, Chroma, Ollama, MCP, LoRA fine-tuning, DPO with TRL, RAGAS, Langfuse, EU AI Act checklists
-- **ML:** PyTorch, TensorFlow/Keras, MLX, scikit-learn, XGBoost, MLflow, SHAP, spaCy, time series, computer vision
-- **Data:** PostgreSQL, DuckDB, dbt, Dagster, Prefect, Airflow, Excel and Power BI-ready exports
-- **Engineering:** FastAPI, Next.js, TypeScript, Java (Spring Boot), C++, Kubernetes, Helm, Kafka, MQTT, Prometheus, Grafana
+- **GenAI:** RAG, LangGraph, Qdrant, FAISS, Chroma, Pinecone, Elasticsearch, Ollama, MCP, LoRA fine-tuning, DPO with TRL, RAGAS, Langfuse, EU AI Act checklists
+- **ML:** PyTorch, TensorFlow/Keras, MLX, scikit-learn, XGBoost, MLflow, SHAP, spaCy, NLTK, time series, computer vision
+- **Data:** PostgreSQL (row-level security), Supabase, DuckDB, dbt, Dagster, Prefect, Airflow, Excel and Power BI-ready exports
+- **Engineering:** FastAPI, Gradio, Next.js, TypeScript, Java (Spring Boot), C++, Kubernetes, Helm, Kafka, MQTT, Prometheus, Grafana
 
 ## Background
 
